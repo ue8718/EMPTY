@@ -1,0 +1,27 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/../AM3XVS"
+            ],
+            "defines": [
+                "_DEBUG",
+                "_WINDOWS",
+                "_MBCS",
+                "HOST_BASED",
+                "_WIN32_WINNT=0x0601",
+                "WINVER=0x0601",
+                "_CRT_SECURE_NO_WARNINGS",
+                "_AFXDLL"
+            ],
+            "windowsSdkVersion": "10.0",
+            "compilerPath": "cl.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "windows-msvc-x86"
+        }
+    ],
+    "version": 4
+}

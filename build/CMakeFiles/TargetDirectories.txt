@@ -1,0 +1,3 @@
+C:/Users/av02091.AVISIONHQ/Claude2026/EMPTY/build/CMakeFiles/EMPTY.dir
+C:/Users/av02091.AVISIONHQ/Claude2026/EMPTY/build/CMakeFiles/edit_cache.dir
+C:/Users/av02091.AVISIONHQ/Claude2026/EMPTY/build/CMakeFiles/rebuild_cache.dir
